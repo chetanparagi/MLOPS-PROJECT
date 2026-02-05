@@ -1,0 +1,10 @@
+setup.py
+config/__init__.py
+config/test.py
+mlops_project.egg-info/PKG-INFO
+mlops_project.egg-info/SOURCES.txt
+mlops_project.egg-info/dependency_links.txt
+mlops_project.egg-info/top_level.txt
+src/__init__.py
+src/hello.py
+utils/__init__.py
