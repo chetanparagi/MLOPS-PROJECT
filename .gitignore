@@ -5,4 +5,3 @@ MLOPS_PROJECT_1.egg-info/
 *.pkl
 *.joblib
 __pycache__/
-venv/
